@@ -1,4 +1,4 @@
-# perf-optimize
+# 100x-optimize（一百倍優化）
 
 把「快 100 倍、記憶體砍到 1/5」這種無法驗證的口號，翻成可量測、可驗證、做不到會說實話的工作流程。
 
@@ -13,7 +13,7 @@ AI 拿到「幫我優化效能」時最常見的行為是：不建 baseline 就�
 支援 `SKILL.md` 的 agent（Claude Code、Hana、或任何讀取 skill 目錄的框架）：
 
 ```
-<你的 skills 目錄>/perf-optimize/
+<你的 skills 目錄>/100x-optimize/
 ├── SKILL.md
 └── references/
     ├── acceptance.md        # 多層部署（CDN／邊緣／來源站）的驗收邊界
@@ -22,7 +22,7 @@ AI 拿到「幫我優化效能」時最常見的行為是：不建 baseline 就�
     └── request-template.md  # 給人用的需求改寫範本
 ```
 
-Claude Code 放在 `~/.claude/skills/perf-optimize/`；其他框架放進它掃描的 skills 目錄即可，`SKILL.md` 的 frontmatter 就是入口。
+Claude Code 放在 `~/.claude/skills/100x-optimize/`；其他框架放進它掃描的 skills 目錄即可，`SKILL.md` 的 frontmatter 就是入口。
 
 ## 怎麼用
 
@@ -34,7 +34,7 @@ Claude Code 放在 `~/.claude/skills/perf-optimize/`；其他框架放進它掃�
 - 「服務常斷線，重試好像沒用」
 - 「記憶體一直漲」
 
-也可以指定軸：`/perf-optimize 記憶體 穩態 RSS 砍一半`。
+也可以指定軸：`/100x-optimize 記憶體 穩態 RSS 砍一半`。
 
 ## 流程（五節）
 
