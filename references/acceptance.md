@@ -10,7 +10,7 @@
 ## 量測方式
 - 前端：field 為主（真實使用者 INP／LCP）。lab 用 Lighthouse，寫明裝置、CPU 降速倍數與網路檔位。
 - 後端分兩組同時跑：
-  - **bypass cache**：帶 cache-bust 參數或 `Cache-Control: no-cache` 向量來源站，看真實運算時間。
+  - **bypass cache**：帶 cache-bust 參數或 `Cache-Control: no-cache` 直打來源站，看真實運算時間。
   - **正常請求**：量邊緣，記 HIT／MISS 與快取命中率；命中率變動要一起報。
 - DB：`EXPLAIN (ANALYZE, BUFFERS)` 跑在生產量級的副本上。小資料集的查詢計畫會騙人。
 - 資料新鮮度是護欄：任何快取改動都要寫出「最大資料延遲幾秒」與失效條件；時間戳不可退步。

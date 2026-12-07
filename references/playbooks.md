@@ -3,7 +3,7 @@
 > 用法：先有 profile 或 log 證據指向某處，再看對應那一節。沒證據就照表全上，等於亂改。
 
 ## 後端慢
-1. N+1 查詢：一次請求打了幾條 SQL？`EXPLAIN (ANALYZE, BUFFERS)` 出現 Seq Scan 就是缺索引或查詢寫壞。
+1. N+1 查詢：一次請求打了幾條 SQL？`EXPLAIN (ANALYZE, BUFFERS)` 出現 Seq Scan 就是缺索引或查詢寫壞（此為 PostgreSQL 指令；MySQL 用 `EXPLAIN ANALYZE`、其他資料庫換對應的執行計畫指令）。
 2. 非同步路徑裡的同步阻塞：async 函式內做 CPU 重活或同步 I/O，整個事件迴圈卡住。
 3. 序列化：回傳大 JSON 前先裁剪欄位；別把整表撈出來再篩。
 
